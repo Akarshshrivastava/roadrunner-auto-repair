@@ -1,5 +1,5 @@
 /* ==========================================================
-   MAIN.JS — Bahler Works LLC
+   MAIN.JS — Infinity Construction LLC
    ========================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -87,7 +87,7 @@ function initSmoothScroll() {
    SCROLL SPY — highlight active nav link
    ---------------------------------------------------------- */
 function initScrollSpy() {
-  const sections = ['services', 'about', 'fleet', 'process', 'contact'].map(id => document.getElementById(id)).filter(Boolean);
+  const sections = ['services', 'about', 'past-work', 'process', 'contact'].map(id => document.getElementById(id)).filter(Boolean);
   const links    = document.querySelectorAll('.nav-links a[data-section]');
 
   const observer = new IntersectionObserver(
