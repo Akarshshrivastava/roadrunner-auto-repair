@@ -1,5 +1,5 @@
 /* ==========================================================
-   MAIN.JS — Infinity Construction LLC
+   MAIN.JS — Roadrunner Auto Repair LLC
    ========================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -87,7 +87,7 @@ function initSmoothScroll() {
    SCROLL SPY — highlight active nav link
    ---------------------------------------------------------- */
 function initScrollSpy() {
-  const sections = ['services', 'about', 'past-work', 'process', 'contact'].map(id => document.getElementById(id)).filter(Boolean);
+  const sections = ['services', 'about', 'shop', 'reviews', 'contact'].map(id => document.getElementById(id)).filter(Boolean);
   const links    = document.querySelectorAll('.nav-links a[data-section]');
 
   const observer = new IntersectionObserver(
